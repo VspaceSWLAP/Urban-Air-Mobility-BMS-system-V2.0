@@ -1,7 +1,5 @@
 # Urban Air Mobility BMS — V1.0
 
-**English** | [한국어](README.ko.md)
-
 ![MCU](https://img.shields.io/badge/MCU-STM32F405RG-03234B?logo=stmicroelectronics&logoColor=white)
 ![AFE](https://img.shields.io/badge/AFE-LTC6803-0067B9)
 ![IDE](https://img.shields.io/badge/IDE-IAR%20EWARM%208.3-E4002B)
