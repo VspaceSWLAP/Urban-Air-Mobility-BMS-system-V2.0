@@ -311,4 +311,4 @@ A prebuilt `.hex` image is attached to each [Release](../../releases).
 
 ## Author
 
-**Suho Yoo** — [@yoosuho](https://github.com/yoosuho)
+**Suho Yu** — [@yoosuho](https://github.com/yoosuho)
